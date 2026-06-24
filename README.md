@@ -75,6 +75,7 @@
 - **[DALL·E 3](https://openai.com/dall-e-3)** — OpenAI's image generation model
 - **[Stable Diffusion](https://stability.ai)** — Open-source image generation
 - **[Runway](https://runwayml.com)** — AI video generation and editing
+- **[ImagineClip](https://imagineclip.com)** — AI video generator for avatar clips, stylized scenes, and social-ready videos
 - **[Pika](https://pika.art)** — AI video creation platform
 - **[Leonardo AI](https://leonardo.ai)** — AI art generator for game assets
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** — Node-based UI for Stable Diffusion
