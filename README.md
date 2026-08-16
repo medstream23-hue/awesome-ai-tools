@@ -76,6 +76,7 @@
 - **[Stable Diffusion](https://stability.ai)** — Open-source image generation
 - **[Runway](https://runwayml.com)** — AI video generation and editing
 - **[Pika](https://pika.art)** — AI video creation platform
+- **[videos.social](https://videos.social/?utm_source=medstream23-hue-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d)** — Turn blogs, PDFs, and prompts into editable faceless videos
 - **[Leonardo AI](https://leonardo.ai)** — AI art generator for game assets
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** — Node-based UI for Stable Diffusion
 
