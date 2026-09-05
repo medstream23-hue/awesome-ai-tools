@@ -81,6 +81,7 @@
 
 ## 🤖 AI Agents & Automation
 
+- **[Agent QA](https://github.com/vostride/agent-qa)** — Source-available agent for natural-language web, Android, and iOS application tests
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** — Autonomous AI agent framework
 - **[CrewAI](https://www.crewai.com)** — Multi-agent orchestration framework
 - **[n8n](https://n8n.io)** — Workflow automation with AI nodes
