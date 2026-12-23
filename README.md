@@ -42,6 +42,7 @@
 - **[vLLM](https://github.com/vllm-project/vllm)** — High-throughput LLM serving
 - **[LM Studio](https://lmstudio.ai)** — Desktop app for running local LLMs
 - **[OpenRouter](https://openrouter.ai)** — Unified API for 200+ models
+- **[MixAI](https://imixai.xyz)** — API for text and image models from multiple providers
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — Call 100+ LLMs with OpenAI-compatible format
 - **[Weights & Biases](https://wandb.ai)** — ML experiment tracking and visualization
 - **[Langfuse](https://langfuse.com)** — Open-source LLM observability & tracing
