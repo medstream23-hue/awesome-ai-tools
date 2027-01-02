@@ -76,6 +76,7 @@
 - **[Stable Diffusion](https://stability.ai)** — Open-source image generation
 - **[Runway](https://runwayml.com)** — AI video generation and editing
 - **[Pika](https://pika.art)** — AI video creation platform
+- **[GenPlenty](https://genplenty.com/)** — Generate a still image and use it as the first frame of a motion-prompted clip
 - **[Leonardo AI](https://leonardo.ai)** — AI art generator for game assets
 - **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** — Node-based UI for Stable Diffusion
 
